@@ -8,7 +8,9 @@ Al conectar dos nodos (modo **C**, ver **[Canvas y modos de edición](Canvas-y-m
 | **Peek** | flecha doble (`<-->`) | fijo en 1 | Requiere que el place tenga al menos 1 token para habilitar la transition, pero **no lo consume** — es un arco de lectura/test |
 | **Inhibit** | círculo hueco | fijo en 1 | **Bloquea** la transition mientras el place tenga al menos 1 token — es la condición inversa a un arco normal |
 
-> **FALTA CAPTURA — `images/arcos-tres-tipos.png`**
+> [!NOTE]
+> **Falta captura** — `images/arcos-tres-tipos.png`
+>
 > Un mismo place conectado a tres transitions distintas, una con arco Consume, una con Peek y una con Inhibit, para comparar la notación visual lado a lado.
 
 ## Por qué Peek e Inhibit tienen peso fijo en 1
@@ -21,7 +23,9 @@ Al conectar dos nodos (modo **C**, ver **[Canvas y modos de edición](Canvas-y-m
 2. En el panel de la derecha, elegir Consume / Peek / Inhibit con los íconos correspondientes (ojo para Peek, prohibido para Inhibit).
 3. Para arcos Consume, el stepper de **Peso** al lado permite subir/bajar el peso (1–99); también desde el menú contextual con **Aumentar/Disminuir peso**.
 
-> **FALTA CAPTURA — `images/arcos-selector-tipo.png`**
+> [!NOTE]
+> **Falta captura** — `images/arcos-selector-tipo.png`
+>
 > El panel de Selección con un arco elegido, mostrando el selector de tipo (Consume/Peek/Inhibit) y el stepper de peso.
 
 ## Cuándo usar cada uno

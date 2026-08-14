@@ -2,7 +2,9 @@
 
 Menú **Editar → Propiedades del net** abre un panel dockeable (título **"Propiedades del net"**) con cuatro propiedades formales de la red, calculadas por `petricrab-core`. Podés dejarlo abierto al lado del canvas mientras editás — se recalcula solo.
 
-> **FALTA CAPTURA — `images/analisis-panel-propiedades.png`**
+> [!NOTE]
+> **Falta captura** — `images/analisis-panel-propiedades.png`
+>
 > El panel "Propiedades del net" abierto al lado del canvas, con las cuatro secciones visibles (Acotamiento, Liveness, Reversibilidad, Deadlocks).
 
 ## Acotamiento
@@ -39,9 +41,12 @@ Un **deadlock** es un marcado alcanzable donde **ninguna** transition está habi
 
 Si no hay ninguno, se muestra **"Sin deadlocks conocidos"**.
 
-> **FALTA CAPTURA — `images/analisis-deadlock-panel.png`**
+> [!NOTE]
+> **Falta captura** — `images/analisis-deadlock-panel.png`
+>
 > La sección Deadlocks del panel con al menos un deadlock listado y el botón "Ver ruta" visible. La captura `images/03-deadlock-route.png` ya muestra el resultado de seguir esa ruta, pero falta la vista previa del panel antes de apretar el botón.
 
 ## Deadlocks con inhibit sobre places no acotados
 
-Por ahora, el análisis exacto de deadlocks con arcos inhibit sobre places no acotados (vía siphons) todavía no está implementado — está en el roadmap del proyecto. Para redes acotadas o sin inhibit sobre places no acotados, el análisis es exacto.
+> [!WARNING]
+> El análisis exacto de deadlocks con arcos inhibit sobre places no acotados (vía siphons) todavía no está implementado — está en el roadmap del proyecto. Para redes acotadas o sin inhibit sobre places no acotados, el análisis es exacto.

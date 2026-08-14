@@ -1,4 +1,4 @@
-# petricrab
+# 🦀 petricrab
 
 Bienvenido a la wiki de **petricrab**, una librería y editor visual en Rust para modelar y simular [redes de Petri](https://es.wikipedia.org/wiki/Red_de_Petri).
 

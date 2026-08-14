@@ -19,7 +19,9 @@ Menú **Editar → Explorar espacio de estados** abre el panel dockeable **"Graf
 - Botón **Ajustar a la vista** (ícono maximize) para recentrar el grafo completo.
 - Al hacer click en un nodo se abre **"Información del estado"**: el marcado completo, qué transiciones están habilitadas y cuáles deshabilitadas en ese estado, y un botón **Ver ruta** para reproducir el camino desde el estado actual hasta ese nodo sobre el canvas real (ver **[Ver ruta](Ver-ruta)**).
 
-> **FALTA CAPTURA — `images/grafo-info-estado.png`**
+> [!NOTE]
+> **Falta captura** — `images/grafo-info-estado.png`
+>
 > Un nodo del grafo seleccionado, con el panel "Información del estado" abierto mostrando marcado, habilitadas/deshabilitadas y el botón "Ver ruta".
 
 ## Redes no acotadas: grafo de cobertura de Karp-Miller

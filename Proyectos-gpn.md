@@ -17,12 +17,17 @@
 | **Recientes** | Submenú con los últimos proyectos abiertos, persistido entre sesiones |
 | **Salir** | Cierra la app |
 
-> **FALTA CAPTURA — `images/proyectos-menu-archivo.png`**
+> [!NOTE]
+> **Falta captura** — `images/proyectos-menu-archivo.png`
+>
 > El menú Archivo desplegado, mostrando Nuevo / Guardar / Recientes (con al menos un proyecto en la lista) / Salir.
 
 ## Versionado del formato
 
-El formato `.gpn` tiene un número de versión interno (versión actual: **3**). Un archivo guardado con una versión distinta de la que usa la app **no carga** — todavía no hay migración automática entre versiones. Si actualizás la app y no podés abrir un `.gpn` viejo, ese es el motivo más probable.
+El formato `.gpn` tiene un número de versión interno (versión actual: **3**).
+
+> [!WARNING]
+> Un archivo guardado con una versión distinta de la que usa la app **no carga** — todavía no hay migración automática entre versiones. Si actualizás la app y no podés abrir un `.gpn` viejo, ese es el motivo más probable.
 
 ## Tema (claro/oscuro)
 

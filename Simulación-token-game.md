@@ -20,7 +20,9 @@ El ícono de play en la barra de herramientas abre un popup flotante con:
 - **Reiniciar**: vuelve al marcado que había cuando se abrió el popup de simulación (no necesariamente el marcado inicial del archivo, si ya se venía simulando).
 - **Paso adelante**: vuelve a aplicar un disparo deshecho con "Paso atrás" (redo dentro de la sesión de simulación).
 
-> **FALTA CAPTURA — `images/simulacion-popup.png`**
+> [!NOTE]
+> **Falta captura** — `images/simulacion-popup.png`
+>
 > El popup de simulación abierto, con el marking visible, al menos una transition en la lista de habilitadas, y los tres botones (paso atrás / reiniciar / paso adelante).
 
 ## Qué todavía no existe
