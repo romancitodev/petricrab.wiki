@@ -27,7 +27,8 @@ El ícono de play en la barra de herramientas abre un popup flotante con:
 
 ## Qué todavía no existe
 
-Deshacer/rehacer general de edición (agregar/mover/borrar elementos) figura en el menú **Editar** pero está marcado "Próximamente" — no implementado todavía. El paso atrás/adelante del popup de simulación es solo para el token game, es una función distinta.
+> [!CAUTION]
+> Deshacer/rehacer general de edición (agregar/mover/borrar elementos) figura en el menú **Editar** pero está marcado "Próximamente" — no implementado todavía. El paso atrás/adelante del popup de simulación es **solo para el token game** (disparos), no cubre editar el net.
 
 ## Ver el resultado de un disparo específico del análisis
 

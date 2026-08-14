@@ -12,15 +12,20 @@
 
 | Ítem | Qué hace |
 | --- | --- |
-| **Nuevo** | Empieza un net vacío (pide confirmación si hay cambios sin guardar, según corresponda) |
-| **Guardar** | Guarda el proyecto actual como `.gpn` |
+| **Nuevo** | Empieza un net vacío |
+| **Abrir…** | Abre un `.gpn` elegido con el selector de archivos del sistema |
+| **Guardar** | Guarda sobre el archivo actual; si el proyecto nunca se guardó, se comporta como "Guardar como…" |
+| **Guardar como…** | Guarda siempre eligiendo archivo/ubicación con el selector del sistema |
 | **Recientes** | Submenú con los últimos proyectos abiertos, persistido entre sesiones |
 | **Salir** | Cierra la app |
+
+> [!CAUTION]
+> **Nuevo** y **Abrir…** reemplazan el net actual al toque, sin preguntar si hay cambios sin guardar. Si estabas editando algo y no lo guardaste, se pierde. Guardá antes de usar cualquiera de los dos si te importa el estado actual.
 
 > [!NOTE]
 > **Falta captura** — `images/proyectos-menu-archivo.png`
 >
-> El menú Archivo desplegado, mostrando Nuevo / Guardar / Recientes (con al menos un proyecto en la lista) / Salir.
+> El menú Archivo desplegado, mostrando Nuevo / Abrir… / Guardar / Recientes (con al menos un proyecto en la lista) / Salir.
 
 ## Versionado del formato
 

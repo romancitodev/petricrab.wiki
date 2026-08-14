@@ -23,7 +23,8 @@ Cualquier resultado de **[Análisis de la red](Análisis-de-la-red)** o del **[G
 | Atrás / Reiniciar / Cerrar (botones) | Navegación manual o salir del modo ruta |
 | **Esc** | Cierra el modo ruta |
 
-Mientras se reproduce la ruta, el canvas queda de **solo lectura** (no se puede arrastrar, seleccionar ni editar nada), pero pan/zoom siguen libres para poder mirar alrededor de la red mientras avanza.
+> [!IMPORTANT]
+> Mientras se reproduce la ruta, el canvas queda de **solo lectura**: no se puede arrastrar, seleccionar ni editar nada. Si parece que la app no responde a un click sobre un place o transition, es por esto — pan/zoom siguen libres, pero para volver a editar hay que cerrar el modo ruta primero (**Esc** o el botón **Cerrar**).
 
 ## Redes no acotadas
 

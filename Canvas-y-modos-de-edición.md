@@ -17,6 +17,9 @@
 - Tecla **Supr** o **Backspace** borra todo lo seleccionado.
 - Click derecho sobre cualquier elemento abre un menú contextual con las mismas acciones que el panel de Selección (tokens, disparar, eliminar, etc.), sin necesidad de abrir el panel.
 
+> [!CAUTION]
+> Deshacer/rehacer para edición todavía no existe (ver **[Simulación (token game)](Simulación-token-game)**). Borrar con **Supr** es permanente: no hay forma de recuperarlo desde la UI. Guardá el proyecto (**Archivo → Guardar**) antes de hacer cambios grandes si no querés arriesgarte.
+
 > [!NOTE]
 > **Falta captura** — `images/canvas-marquee-seleccion.png`
 >
@@ -39,7 +42,8 @@ La barra de herramientas de la izquierda (o los atajos de teclado) cambian el mo
 >
 > Zoom a la barra de herramientas de la izquierda con los 5 modos visibles, idealmente con el modo activo resaltado.
 
-También se puede agregar un place o transition con click derecho sobre el fondo (**Agregar place aquí** / **Agregar transition aquí**), sin cambiar de modo.
+> [!TIP]
+> No hace falta cambiar de modo para agregar un solo elemento: click derecho sobre el fondo del canvas y **Agregar place aquí** / **Agregar transition aquí** lo crea ahí mismo, quedándote en modo Seleccionar.
 
 ## Places
 
