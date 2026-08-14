@@ -17,7 +17,7 @@
 - Tecla **Supr** o **Backspace** borra todo lo seleccionado.
 - Click derecho sobre cualquier elemento abre un menú contextual con las mismas acciones que el panel de Selección (tokens, disparar, eliminar, etc.), sin necesidad de abrir el panel.
 
-> **⚠️ FALTA CAPTURA — `images/canvas-marquee-seleccion.png`**
+> **FALTA CAPTURA — `images/canvas-marquee-seleccion.png`**
 > Un arrastre de marquee en curso sobre varios elementos, mostrando el rectángulo de selección.
 
 ## Modos de edición
@@ -32,7 +32,7 @@ La barra de herramientas de la izquierda (o los atajos de teclado) cambian el mo
 | Conectar (arco) | **C** | cable | Click en un nodo de origen y después en uno de destino traza un arco entre ambos |
 | Agregar nota | **N** | nota adhesiva | Crea una nota de texto libre en la posición clickeada |
 
-> **⚠️ FALTA CAPTURA — `images/canvas-barra-modos.png`**
+> **FALTA CAPTURA — `images/canvas-barra-modos.png`**
 > Zoom a la barra de herramientas de la izquierda con los 5 modos visibles, idealmente con el modo activo resaltado.
 
 También se puede agregar un place o transition con click derecho sobre el fondo (**Agregar place aquí** / **Agregar transition aquí**), sin cambiar de modo.
@@ -63,7 +63,7 @@ Las notas son texto libre suelto en el canvas, sin conexión al modelo formal (n
 - Un segundo click sobre la nota **ya seleccionada** recién ahí abre el texto para editar inline. Esto es a propósito: así arrastrar una nota que ya estaba seleccionada no la mete en modo edición por accidente.
 - Se les puede cambiar el color desde el panel de Selección, igual que a los places.
 
-> **⚠️ FALTA CAPTURA — `images/canvas-nota-edicion.png`**
+> **FALTA CAPTURA — `images/canvas-nota-edicion.png`**
 > Una nota en modo edición inline (cursor de texto visible) y, si se puede en la misma captura o en una segunda, el selector de color del panel de Selección para una nota.
 
 ## Panel Estructura

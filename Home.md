@@ -27,4 +27,4 @@ Para referencia rápida en el medio de una sesión: **[Atajos de teclado](Atajos
 
 ## Sobre las capturas de esta wiki
 
-Algunas páginas todavía tienen placeholders de imagen en vez de una captura real (`⚠️ FALTA CAPTURA`). La lista completa de qué falta fotografiar y cómo está en **[Capturas pendientes](Capturas-pendientes)**.
+Algunas páginas todavía tienen placeholders de imagen en vez de una captura real (`FALTA CAPTURA`). La lista completa de qué falta fotografiar y cómo está en **[Capturas pendientes](Capturas-pendientes)**.

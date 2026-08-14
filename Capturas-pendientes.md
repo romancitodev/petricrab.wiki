@@ -1,6 +1,6 @@
 # Capturas pendientes
 
-Checklist de screenshots que faltan para reemplazar los placeholders `⚠️ FALTA CAPTURA` del resto de la wiki. Las capturas que **ya existen** (reusadas del README principal) no están acá.
+Checklist de screenshots que faltan para reemplazar los placeholders `FALTA CAPTURA` del resto de la wiki. Las capturas que **ya existen** (reusadas del README principal) no están acá.
 
 Formato de archivo: PNG, ancho recomendado ~1200–1600px (el mismo tamaño de ventana que usaste para las del README ya sirve). Guardalas en `images/` con el nombre exacto indicado — así los links de cada página ya apuntan bien sin tocar el markdown.
 

@@ -17,7 +17,7 @@
 | **Recientes** | Submenú con los últimos proyectos abiertos, persistido entre sesiones |
 | **Salir** | Cierra la app |
 
-> **⚠️ FALTA CAPTURA — `images/proyectos-menu-archivo.png`**
+> **FALTA CAPTURA — `images/proyectos-menu-archivo.png`**
 > El menú Archivo desplegado, mostrando Nuevo / Guardar / Recientes (con al menos un proyecto en la lista) / Salir.
 
 ## Versionado del formato
